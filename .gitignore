@@ -1,0 +1,8 @@
+source/build/
+*.log
+*.dmp
+*.asi
+*.dll
+*.exe
+*.sqlite*
+__pycache__/
